@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#fffaf5">
+  <meta name="theme-color" content="#fbf9ff">
   <title>Morph — Morpheme Practice</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -13,24 +13,41 @@
 <body>
   <main class="shell">
     <header class="topbar">
-      <a class="brand" href="#"><span class="brand-mark">m</span> morph<span class="dot">.</span></a>
+      <a class="brand" href="#" id="home-link"><span class="brand-mark">m</span> morph<span class="dot">.</span></a>
       <div class="score-pill"><span>⚡</span><strong id="points">0</strong><small>points</small></div>
     </header>
-    <section class="intro">
-      <div class="eyebrow">WORD BUILDER'S CLUB</div>
-      <h1>Small parts.<br><span>Big words.</span></h1>
-      <p>Practice prefixes, roots, and suffixes one question at a time.</p>
+
+    <section id="dashboard" class="dashboard">
+      <div class="intro">
+        <div class="eyebrow">YOUR WORD WORKSPACE</div>
+        <h1>Ready to<br><span>level up?</span></h1>
+        <p>Build your morpheme skills, one quick session at a time.</p>
+      </div>
+      <section class="stats-grid" aria-label="Your stats">
+        <article class="stat-card"><span class="stat-icon lavender">✦</span><strong id="dash-points">0</strong><small>Total points</small></article>
+        <article class="stat-card"><span class="stat-icon mint">✓</span><strong id="session-count">0</strong><small>Sessions finished</small></article>
+        <article class="stat-card"><span class="stat-icon pink">◎</span><strong id="best-score">—</strong><small>Best session</small></article>
+      </section>
+      <button id="start-practice" class="start-button"><span>Start practicing</span><span>→</span></button>
+      <section class="history-section">
+        <div class="section-heading"><div><div class="eyebrow">YOUR PROGRESS</div><h2>Previous sessions</h2></div><span id="history-total" class="history-count">0 sessions</span></div>
+        <div id="history-list" class="history-list"></div>
+      </section>
     </section>
-    <section class="progress-wrap" aria-label="Quiz progress">
-      <div class="progress-meta"><span id="question-count">QUESTION 1</span><span id="streak">0 day streak 🔥</span></div>
-      <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
-    </section>
-    <section class="quiz-card" aria-live="polite">
-      <div class="tag-row"><span id="category" class="category-tag">PREFIXES</span><span class="worth">+10 points</span></div>
-      <h2 id="prompt">Loading your first question…</h2>
-      <div id="answers" class="answers"></div>
-      <div id="feedback" class="feedback" hidden></div>
-      <button id="next" class="next-button" disabled>Check answer</button>
+
+    <section id="practice" hidden>
+      <div class="practice-heading"><button id="back-dashboard" class="back-button">← Dashboard</button><span class="practice-label">PRACTICE SESSION</span></div>
+      <section class="progress-wrap" aria-label="Quiz progress">
+        <div class="progress-meta"><span id="question-count">QUESTION 1</span><span id="streak">0 correct in a row 🔥</span></div>
+        <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+      </section>
+      <section class="quiz-card" aria-live="polite">
+        <div class="tag-row"><span id="category" class="category-tag">PREFIXES</span><span class="worth">+10 points</span></div>
+        <h2 id="prompt">Loading your first question…</h2>
+        <div id="answers" class="answers"></div>
+        <div id="feedback" class="feedback" hidden></div>
+        <button id="next" class="next-button" disabled>Check answer</button>
+      </section>
     </section>
     <footer><span>Made for curious word nerds.</span><span id="total">0 questions in the deck</span></footer>
   </main>
