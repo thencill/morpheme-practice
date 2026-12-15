@@ -1,4 +1,19 @@
 const $ = (id) => document.getElementById(id);
+
+const palettes = [
+  { name: "green", accent: "#9bcdb4", hover: "#7fb99d", soft: "#edf8f1", tint: "#dff1e6", deep: "#477f61", glow: "#e7f6ed" },
+  { name: "blue", accent: "#a7c5e8", hover: "#88addb", soft: "#eef5fc", tint: "#e0ecf9", deep: "#527cae", glow: "#eaf3fc" },
+  { name: "pink", accent: "#e8b4c5", hover: "#d895ad", soft: "#fff1f5", tint: "#f8e1e9", deep: "#a95e7a", glow: "#fff0f4" },
+  { name: "purple", accent: "#b9a5df", hover: "#a38acb", soft: "#f4effb", tint: "#e9e0f6", deep: "#8068a9", glow: "#f1eafb" }
+];
+const palette = palettes[Math.floor(Math.random() * palettes.length)];
+document.documentElement.style.setProperty("--accent", palette.accent);
+document.documentElement.style.setProperty("--accent-hover", palette.hover);
+document.documentElement.style.setProperty("--accent-soft", palette.soft);
+document.documentElement.style.setProperty("--accent-tint", palette.tint);
+document.documentElement.style.setProperty("--accent-deep", palette.deep);
+document.documentElement.style.setProperty("--accent-glow", palette.glow);
+
 let questions = [];
 let current = null;
 let selected = null;
