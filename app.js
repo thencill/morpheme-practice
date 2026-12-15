@@ -7,9 +7,16 @@ let points = Number(localStorage.getItem("morph-points") || 0);
 let streak = Number(localStorage.getItem("morph-streak") || 0);
 let questionNumber = 0;
 let deck = [];
+let sessionCorrect = 0;
+let sessionAnswered = 0;
+let sessionPoints = 0;
+let sessionSaved = false;
+const HISTORY_KEY = "morph-sessions";
+let history = JSON.parse(localStorage.getItem(HISTORY_KEY) || "[]");
 
 $("points").textContent = points;
 $("streak").textContent = streak + " correct in a row 🔥";
+renderDashboard();
 
 fetch("questions.json")
   .then((response) => {
@@ -20,11 +27,10 @@ fetch("questions.json")
     questions = data.questions || [];
     $("total").textContent = questions.length + " questions in the deck";
     if (!questions.length) throw new Error("Add some questions to questions.json first.");
-    startDeck();
+    renderDashboard();
   })
   .catch((error) => {
-    $("prompt").textContent = "Couldn't load the question deck.";
-    $("answers").innerHTML = '<p class="empty">Check that questions.json is in the same folder as index.html.</p>';
+    $("total").textContent = "Question deck unavailable";
     console.error(error);
   });
 
@@ -38,20 +44,72 @@ function shuffle(items) {
 }
 
 function startDeck() {
+  if (!questions.length) return;
   deck = shuffle(questions);
   questionNumber = 0;
+  sessionCorrect = 0;
+  sessionAnswered = 0;
+  sessionPoints = 0;
+  sessionSaved = false;
+  $("dashboard").hidden = true;
+  $("practice").hidden = false;
+  $("streak").textContent = streak + " correct in a row 🔥";
   showQuestion();
+}
+
+function showDashboard() {
+  $("practice").hidden = true;
+  $("dashboard").hidden = false;
+  renderDashboard();
+}
+
+function renderDashboard() {
+  $("points").textContent = points;
+  $("dash-points").textContent = points;
+  $("session-count").textContent = history.length;
+  $("history-total").textContent = history.length + (history.length === 1 ? " session" : " sessions");
+  $("best-score").textContent = history.length ? Math.max(...history.map((s) => s.score)) + " pts" : "—";
+
+  const list = $("history-list");
+  if (!history.length) {
+    list.innerHTML = '<div class="empty-history"><span class="empty-icon">✧</span><strong>No sessions yet</strong><p>Your completed practice sessions will show up here.</p></div>';
+    return;
+  }
+  list.innerHTML = "";
+  history.slice(0, 8).forEach((session) => {
+    const item = document.createElement("article");
+    item.className = "history-item";
+    const date = new Date(session.date);
+    const dateText = date.toLocaleDateString(undefined, { month: "short", day: "numeric", year: "numeric" });
+    const accuracy = session.answered ? Math.round(session.correct / session.answered * 100) : 0;
+    item.innerHTML = `<div class="history-symbol">✓</div><div class="history-info"><strong>${dateText}</strong><small>${session.correct}/${session.answered} correct · ${accuracy}% accuracy</small></div><div class="history-score">+${session.score}<small>points</small></div>`;
+    list.appendChild(item);
+  });
+}
+
+function saveSession() {
+  if (sessionSaved || sessionAnswered === 0) return;
+  history.unshift({
+    date: new Date().toISOString(),
+    correct: sessionCorrect,
+    answered: sessionAnswered,
+    score: sessionPoints
+  });
+  history = history.slice(0, 30);
+  localStorage.setItem(HISTORY_KEY, JSON.stringify(history));
+  sessionSaved = true;
 }
 
 function showQuestion() {
   if (questionNumber >= deck.length) {
-    $("category").textContent = "NICE WORK";
+    saveSession();
+    $("category").textContent = "SESSION COMPLETE";
     $("prompt").textContent = "You finished the deck!";
-    $("answers").innerHTML = '<p class="empty">You practiced every question. Shuffle up and go again?</p>';
+    $("answers").innerHTML = '<div class="session-result"><strong>+' + sessionPoints + ' points</strong><span>' + sessionCorrect + ' out of ' + sessionAnswered + ' correct</span></div>';
     $("feedback").hidden = true;
     $("next").disabled = false;
-    $("next").textContent = "Play again";
-    $("next").onclick = startDeck;
+    $("next").textContent = "Back to dashboard";
+    $("next").onclick = showDashboard;
     $("progress").style.width = "100%";
     return;
   }
@@ -67,7 +125,6 @@ function showQuestion() {
   $("next").textContent = "Check answer";
   $("next").onclick = checkAnswer;
 
-  // Every distractor comes from another question's correct answer in questions.json.
   const otherAnswers = [...new Set(questions
     .filter((q) => q.id !== current.id && q.answer.toLowerCase() !== current.answer.toLowerCase())
     .map((q) => q.answer))];
@@ -95,6 +152,7 @@ function chooseAnswer(button, option) {
 function checkAnswer() {
   if (answered || selected === null) return;
   answered = true;
+  sessionAnswered++;
   const correct = selected.toLowerCase() === current.answer.toLowerCase();
   document.querySelectorAll(".answer").forEach((button) => {
     button.disabled = true;
@@ -103,8 +161,10 @@ function checkAnswer() {
   });
   if (correct) {
     points += 10;
+    sessionPoints += 10;
+    sessionCorrect++;
     streak += 1;
-    $("feedback").innerHTML = "<strong>That's right! +10 points 🎉</strong>" + current.explanation;
+    $("feedback").innerHTML = "<strong>That's right! +10 points 🎉</strong>" + escapeHtml(current.explanation);
   } else {
     streak = 0;
     $("feedback").innerHTML = "<strong>Not quite — the answer is “" + escapeHtml(current.answer) + "”.</strong>" + escapeHtml(current.explanation);
@@ -122,3 +182,10 @@ function checkAnswer() {
 function escapeHtml(value) {
   return String(value).replace(/[&<>"']/g, (char) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[char]));
 }
+
+$("start-practice").addEventListener("click", startDeck);
+$("back-dashboard").addEventListener("click", showDashboard);
+$("home-link").addEventListener("click", (event) => {
+  event.preventDefault();
+  showDashboard();
+});
