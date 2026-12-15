@@ -1,0 +1,180 @@
+{
+  "instructions": "Add questions to this array. Each question needs a unique id, category, prompt, answer, and explanation. Wrong answer choices are automatically pulled from the answer fields of other questions in this file.",
+  "questions": [
+    {
+      "id": "q001",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “un-” mean in the word unhappy?",
+      "answer": "not",
+      "explanation": "The prefix un- means “not” or “the opposite of.”"
+    },
+    {
+      "id": "q002",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “re-” mean in rewrite?",
+      "answer": "again",
+      "explanation": "Re- means “again,” so rewrite means to write again."
+    },
+    {
+      "id": "q003",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “pre-” mean in preview?",
+      "answer": "before",
+      "explanation": "Pre- means “before.” A preview is a view before the full thing."
+    },
+    {
+      "id": "q004",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “mis-” mean in misunderstand?",
+      "answer": "wrongly",
+      "explanation": "Mis- means “wrongly” or “badly.”"
+    },
+    {
+      "id": "q005",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “dis-” mean in disagree?",
+      "answer": "opposite of",
+      "explanation": "Dis- can mean “not” or “the opposite of.”"
+    },
+    {
+      "id": "q006",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “sub-” mean in submarine?",
+      "answer": "under",
+      "explanation": "Sub- means “under” or “below.”"
+    },
+    {
+      "id": "q007",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “inter-” mean in interact?",
+      "answer": "between",
+      "explanation": "Inter- means “between” or “among.”"
+    },
+    {
+      "id": "q008",
+      "category": "PREFIX",
+      "prompt": "What does the prefix “bi-” mean in bicycle?",
+      "answer": "two",
+      "explanation": "Bi- means “two.” A bicycle has two wheels."
+    },
+    {
+      "id": "q009",
+      "category": "SUFFIX",
+      "prompt": "What does the suffix “-less” mean in careless?",
+      "answer": "without",
+      "explanation": "-Less means “without.” Careless means without care."
+    },
+    {
+      "id": "q010",
+      "category": "SUFFIX",
+      "prompt": "What does the suffix “-ful” mean in helpful?",
+      "answer": "full of",
+      "explanation": "-Ful means “full of.” Helpful means full of help."
+    },
+    {
+      "id": "q011",
+      "category": "SUFFIX",
+      "prompt": "What does the suffix “-er” mean in teacher?",
+      "answer": "a person who",
+      "explanation": "-Er can mean a person who does an action. A teacher teaches."
+    },
+    {
+      "id": "q012",
+      "category": "SUFFIX",
+      "prompt": "What does the suffix “-able” mean in washable?",
+      "answer": "can be",
+      "explanation": "-Able means “can be.” Washable means it can be washed."
+    },
+    {
+      "id": "q013",
+      "category": "SUFFIX",
+      "prompt": "What does the suffix “-ment” do in enjoyment?",
+      "answer": "makes a noun",
+      "explanation": "-Ment often turns a verb into a noun."
+    },
+    {
+      "id": "q014",
+      "category": "SUFFIX",
+      "prompt": "What does the suffix “-ly” do in quickly?",
+      "answer": "makes an adverb",
+      "explanation": "-Ly often turns an adjective into an adverb."
+    },
+    {
+      "id": "q015",
+      "category": "ROOT",
+      "prompt": "What does the root “bio” mean in biology?",
+      "answer": "life",
+      "explanation": "Bio comes from a Greek root meaning life."
+    },
+    {
+      "id": "q016",
+      "category": "ROOT",
+      "prompt": "What does the root “tele” mean in telephone?",
+      "answer": "far",
+      "explanation": "Tele means far or distant."
+    },
+    {
+      "id": "q017",
+      "category": "ROOT",
+      "prompt": "What does the root “spect” mean in inspect?",
+      "answer": "look",
+      "explanation": "Spect means look or see."
+    },
+    {
+      "id": "q018",
+      "category": "ROOT",
+      "prompt": "What does the root “port” mean in transport?",
+      "answer": "carry",
+      "explanation": "Port means carry."
+    },
+    {
+      "id": "q019",
+      "category": "ROOT",
+      "prompt": "What does the root “dict” mean in predict?",
+      "answer": "say",
+      "explanation": "Dict means say or speak."
+    },
+    {
+      "id": "q020",
+      "category": "ROOT",
+      "prompt": "What does the root “aud” mean in audience?",
+      "answer": "hear",
+      "explanation": "Aud means hear or listen."
+    },
+    {
+      "id": "q021",
+      "category": "ROOT",
+      "prompt": "What does the root “scrib/script” mean in describe?",
+      "answer": "write",
+      "explanation": "Scrib and script come from a root meaning write."
+    },
+    {
+      "id": "q022",
+      "category": "ROOT",
+      "prompt": "What does the root “rupt” mean in interrupt?",
+      "answer": "break",
+      "explanation": "Rupt means break."
+    },
+    {
+      "id": "q023",
+      "category": "WORD PARTS",
+      "prompt": "In the word preview, which part is the prefix?",
+      "answer": "pre-",
+      "explanation": "Pre- is added to the beginning of view and means before."
+    },
+    {
+      "id": "q024",
+      "category": "WORD PARTS",
+      "prompt": "In the word fearless, which part is the suffix?",
+      "answer": "-less",
+      "explanation": "-Less is added to the end of fear."
+    },
+    {
+      "id": "q025",
+      "category": "WORD PARTS",
+      "prompt": "In the word reread, what is the base word?",
+      "answer": "read",
+      "explanation": "Read is the base word. Re- is the prefix meaning again."
+    }
+  ]
+}
