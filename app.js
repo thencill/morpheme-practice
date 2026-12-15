@@ -26,11 +26,19 @@ fetch("questions.json")
   .then((data) => {
     questions = data.questions || [];
     $("total").textContent = questions.length + " questions in the deck";
-    if (!questions.length) throw new Error("Add some questions to questions.json first.");
+    if (!questions.length) throw new Error("The question deck is empty.");
+    $("start-practice").disabled = false;
+    $("start-practice").innerHTML = "<span>Start practicing</span><span>→</span>";
+    $("load-status").textContent = "Your question deck is ready.";
     renderDashboard();
   })
   .catch((error) => {
     $("total").textContent = "Question deck unavailable";
+    $("start-practice").disabled = true;
+    $("start-practice").innerHTML = "<span>Questions unavailable</span><span>!</span>";
+    $("load-status").textContent = location.protocol === "file:"
+      ? "Open this site through a web server (not by double-clicking index.html) so the questions can load."
+      : "Could not load questions.json. Check that it is published in the same folder as index.html, then refresh.";
     console.error(error);
   });
 
@@ -44,7 +52,10 @@ function shuffle(items) {
 }
 
 function startDeck() {
-  if (!questions.length) return;
+  if (!questions.length) {
+    $("load-status").textContent = "The question deck has not loaded yet. Refresh the page and try again.";
+    return;
+  }
   deck = shuffle(questions);
   questionNumber = 0;
   sessionCorrect = 0;
