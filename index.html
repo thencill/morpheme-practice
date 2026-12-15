@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fffaf5">
+  <title>Morph — Morpheme Practice</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">m</span> morph<span class="dot">.</span></a>
+      <div class="score-pill"><span>⚡</span><strong id="points">0</strong><small>points</small></div>
+    </header>
+    <section class="intro">
+      <div class="eyebrow">WORD BUILDER'S CLUB</div>
+      <h1>Small parts.<br><span>Big words.</span></h1>
+      <p>Practice prefixes, roots, and suffixes one question at a time.</p>
+    </section>
+    <section class="progress-wrap" aria-label="Quiz progress">
+      <div class="progress-meta"><span id="question-count">QUESTION 1</span><span id="streak">0 day streak 🔥</span></div>
+      <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+    </section>
+    <section class="quiz-card" aria-live="polite">
+      <div class="tag-row"><span id="category" class="category-tag">PREFIXES</span><span class="worth">+10 points</span></div>
+      <h2 id="prompt">Loading your first question…</h2>
+      <div id="answers" class="answers"></div>
+      <div id="feedback" class="feedback" hidden></div>
+      <button id="next" class="next-button" disabled>Check answer</button>
+    </section>
+    <footer><span>Made for curious word nerds.</span><span id="total">0 questions in the deck</span></footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
