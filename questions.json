@@ -1,243 +1,209 @@
 {
-  "instructions": "These are the 34 review questions transcribed from the uploaded class review video. Wrong answer choices are automatically pulled from the answer fields of other questions in this file.",
-  "questions": [
+  "READ THIS FIRST": "You can edit the questions below without changing the website code. To add a question, copy one question block, paste it at the bottom of the list, and change the words inside the quotation marks. Keep the commas and quotation marks. Do not change the square brackets or curly braces. The website automatically makes the wrong answer choices from the other correct answers.",
+  "Questions": [
     {
-      "id": "q001",
-      "category": "PREFIX",
-      "prompt": "(back, again)",
-      "answer": "re-",
-      "explanation": "Re- means back or again."
+      "Question type": "PREFIX",
+      "What should the student answer?": "(back, again)",
+      "Correct answer": "re-",
+      "Explanation shown after answering": "Re- means back or again."
     },
     {
-      "id": "q002",
-      "category": "PREFIX",
-      "prompt": "(before)",
-      "answer": "pre-",
-      "explanation": "Pre- means before."
+      "Question type": "PREFIX",
+      "What should the student answer?": "(before)",
+      "Correct answer": "pre-",
+      "Explanation shown after answering": "Pre- means before."
     },
     {
-      "id": "q003",
-      "category": "PREFIX",
-      "prompt": "(after, behind, later)",
-      "answer": "post-",
-      "explanation": "Post- means after, behind, or later."
+      "Question type": "PREFIX",
+      "What should the student answer?": "(after, behind, later)",
+      "Correct answer": "post-",
+      "Explanation shown after answering": "Post- means after, behind, or later."
     },
     {
-      "id": "q004",
-      "category": "PREFIX",
-      "prompt": "(before; in front; superior)",
-      "answer": "fore-",
-      "explanation": "Fore- means before, in front, or toward the front."
+      "Question type": "PREFIX",
+      "What should the student answer?": "(before; in front; superior)",
+      "Correct answer": "fore-",
+      "Explanation shown after answering": "Fore- means before, in front, or toward the front."
     },
     {
-      "id": "q005",
-      "category": "PREFIX",
-      "prompt": "(in, at, or near the middle)",
-      "answer": "mid-",
-      "explanation": "Mid- means in, at, or near the middle."
+      "Question type": "PREFIX",
+      "What should the student answer?": "(in, at, or near the middle)",
+      "Correct answer": "mid-",
+      "Explanation shown after answering": "Mid- means in, at, or near the middle."
     },
     {
-      "id": "q006",
-      "category": "SUFFIX",
-      "prompt": "(characterized by or having)",
-      "answer": "-y",
-      "explanation": "The suffix -y can mean characterized by or having."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(characterized by or having)",
+      "Correct answer": "-y",
+      "Explanation shown after answering": "The suffix -y can mean characterized by or having."
     },
     {
-      "id": "q007",
-      "category": "SUFFIX",
-      "prompt": "(possible to; can be done; able)",
-      "answer": "-able/-ible",
-      "explanation": "-Able and -ible mean possible to be or capable of being done."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(possible to; can be done; able)",
+      "Correct answer": "-able/-ible",
+      "Explanation shown after answering": "-Able and -ible mean possible to be or capable of being done."
     },
     {
-      "id": "q008",
-      "category": "SUFFIX",
-      "prompt": "(characterized by how or when something is done)",
-      "answer": "-ly",
-      "explanation": "-Ly often describes how or when something is done."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(characterized by how or when something is done)",
+      "Correct answer": "-ly",
+      "Explanation shown after answering": "-Ly often describes how or when something is done."
     },
     {
-      "id": "q009",
-      "category": "SUFFIX",
-      "prompt": "(act of, state of, result of)",
-      "answer": "-ment",
-      "explanation": "-Ment can indicate an act, state, or result."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(act of, state of, result of)",
+      "Correct answer": "-ment",
+      "Explanation shown after answering": "-Ment can indicate an act, state, or result."
     },
     {
-      "id": "q010",
-      "category": "PREFIX",
-      "prompt": "dis-",
-      "answer": "not, the opposite",
-      "explanation": "Dis- can mean not or the opposite of."
+      "Question type": "PREFIX",
+      "What should the student answer?": "dis-",
+      "Correct answer": "not, the opposite",
+      "Explanation shown after answering": "Dis- can mean not or the opposite of."
     },
     {
-      "id": "q011",
-      "category": "SUFFIX",
-      "prompt": "(state of)",
-      "answer": "-ness",
-      "explanation": "-Ness can mean a state or condition."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(state of)",
+      "Correct answer": "-ness",
+      "Explanation shown after answering": "-Ness can mean a state or condition."
     },
     {
-      "id": "q012",
-      "category": "PREFIX",
-      "prompt": "un-",
-      "answer": "not, the opposite",
-      "explanation": "Un- means not or the opposite of."
+      "Question type": "PREFIX",
+      "What should the student answer?": "un-",
+      "Correct answer": "not, the opposite",
+      "Explanation shown after answering": "Un- means not or the opposite of."
     },
     {
-      "id": "q013",
-      "category": "PREFIX",
-      "prompt": "(not, without)",
-      "answer": "non-",
-      "explanation": "Non- means not or without."
+      "Question type": "PREFIX",
+      "What should the student answer?": "(not, without)",
+      "Correct answer": "non-",
+      "Explanation shown after answering": "Non- means not or without."
     },
     {
-      "id": "q014",
-      "category": "SUFFIX",
-      "prompt": "(act of, result of)",
-      "answer": "-sion/-tion",
-      "explanation": "-Sion and -tion can indicate an act or result."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(act of, result of)",
+      "Correct answer": "-sion/-tion",
+      "Explanation shown after answering": "-Sion and -tion can indicate an act or result."
     },
     {
-      "id": "q015",
-      "category": "PREFIX",
-      "prompt": "in-/im-/il-/ir-",
-      "answer": "not, no, opposite",
-      "explanation": "These prefix forms can mean not, no, or the opposite of."
+      "Question type": "PREFIX",
+      "What should the student answer?": "in-/im-/il-/ir-",
+      "Correct answer": "not, no, opposite",
+      "Explanation shown after answering": "These prefix forms can mean not, no, or the opposite of."
     },
     {
-      "id": "q016",
-      "category": "PREFIX",
-      "prompt": "de-",
-      "answer": "remove/reduce",
-      "explanation": "De- can mean to remove or reduce."
+      "Question type": "PREFIX",
+      "What should the student answer?": "de-",
+      "Correct answer": "remove/reduce",
+      "Explanation shown after answering": "De- can mean to remove or reduce."
     },
     {
-      "id": "q017",
-      "category": "PREFIX",
-      "prompt": "co-/col-/com-/con-",
-      "answer": "with, together",
-      "explanation": "These prefix forms mean with or together."
+      "Question type": "PREFIX",
+      "What should the student answer?": "co-/col-/com-/con-",
+      "Correct answer": "with, together",
+      "Explanation shown after answering": "These prefix forms mean with or together."
     },
     {
-      "id": "q018",
-      "category": "PREFIX",
-      "prompt": "e-/ex-",
-      "answer": "out or from",
-      "explanation": "E- and ex- can mean out or from."
+      "Question type": "PREFIX",
+      "What should the student answer?": "e-/ex-",
+      "Correct answer": "out or from",
+      "Explanation shown after answering": "E- and ex- can mean out or from."
     },
     {
-      "id": "q019",
-      "category": "PREFIX",
-      "prompt": "trans-",
-      "answer": "across, beyond",
-      "explanation": "Trans- means across or beyond."
+      "Question type": "PREFIX",
+      "What should the student answer?": "trans-",
+      "Correct answer": "across, beyond",
+      "Explanation shown after answering": "Trans- means across or beyond."
     },
     {
-      "id": "q020",
-      "category": "PREFIX",
-      "prompt": "dia-",
-      "answer": "between, through, across",
-      "explanation": "Dia- can mean between, through, or across."
+      "Question type": "PREFIX",
+      "What should the student answer?": "dia-",
+      "Correct answer": "between, through, across",
+      "Explanation shown after answering": "Dia- can mean between, through, or across."
     },
     {
-      "id": "q021",
-      "category": "PREFIX",
-      "prompt": "en-/em-/im-/in-",
-      "answer": "cause to be; put into",
-      "explanation": "These prefix forms can mean to cause to be or put into."
+      "Question type": "PREFIX",
+      "What should the student answer?": "en-/em-/im-/in-",
+      "Correct answer": "cause to be; put into",
+      "Explanation shown after answering": "These prefix forms can mean to cause to be or put into."
     },
     {
-      "id": "q022",
-      "category": "SUFFIX",
-      "prompt": "-er/-or",
-      "answer": "someone who; something that",
-      "explanation": "-Er and -or can refer to someone who does something or something that performs a function."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "-er/-or",
+      "Correct answer": "someone who; something that",
+      "Explanation shown after answering": "-Er and -or can refer to someone who does something or something that performs a function."
     },
     {
-      "id": "q023",
-      "category": "SUFFIX",
-      "prompt": "(someone who)",
-      "answer": "-cian",
-      "explanation": "-Cian can refer to a person who practices or is skilled in something."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(someone who)",
+      "Correct answer": "-cian",
+      "Explanation shown after answering": "-Cian can refer to a person who practices or is skilled in something."
     },
     {
-      "id": "q024",
-      "category": "SUFFIX",
-      "prompt": "(someone who does or believes)",
-      "answer": "-ist",
-      "explanation": "-Ist refers to someone who does, practices, or believes something."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(someone who does or believes)",
+      "Correct answer": "-ist",
+      "Explanation shown after answering": "-Ist refers to someone who does, practices, or believes something."
     },
     {
-      "id": "q025",
-      "category": "SUFFIX",
-      "prompt": "(someone or something's origin)",
-      "answer": "-ian",
-      "explanation": "-Ian can describe a person or thing associated with a place, group, or origin."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "(someone or something's origin)",
+      "Correct answer": "-ian",
+      "Explanation shown after answering": "-Ian can describe a person or thing associated with a place, group, or origin."
     },
     {
-      "id": "q026",
-      "category": "SUFFIX",
-      "prompt": "-ous/-eous/-ious",
-      "answer": "full of, having",
-      "explanation": "These suffixes can mean full of or having."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "-ous/-eous/-ious",
+      "Correct answer": "full of, having",
+      "Explanation shown after answering": "These suffixes can mean full of or having."
     },
     {
-      "id": "q027",
-      "category": "SUFFIX",
-      "prompt": "Which suffix means “tending to”?",
-      "answer": "-ive",
-      "explanation": "-Ive can mean tending to or having the nature of."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "Which suffix means “tending to”?",
+      "Correct answer": "-ive",
+      "Explanation shown after answering": "-Ive can mean tending to or having the nature of."
     },
     {
-      "id": "q028",
-      "category": "SUFFIX",
-      "prompt": "Which suffix means “relating to”?",
-      "answer": "-al/-ial",
-      "explanation": "-Al and -ial mean relating to or pertaining to."
+      "Question type": "SUFFIX",
+      "What should the student answer?": "Which suffix means “relating to”?",
+      "Correct answer": "-al/-ial",
+      "Explanation shown after answering": "-Al and -ial mean relating to or pertaining to."
     },
     {
-      "id": "q029",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “fer” mean?",
-      "answer": "carry or bring",
-      "explanation": "Fer means to carry or bring."
+      "Question type": "ROOT",
+      "What should the student answer?": "What does the Latin root “fer” mean?",
+      "Correct answer": "carry or bring",
+      "Explanation shown after answering": "Fer means to carry or bring."
     },
     {
-      "id": "q030",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “mit/mis” mean?",
-      "answer": "send",
-      "explanation": "Mit and mis mean send."
+      "Question type": "ROOT",
+      "What should the student answer?": "What does the Latin root “mit/mis” mean?",
+      "Correct answer": "send",
+      "Explanation shown after answering": "Mit and mis mean send."
     },
     {
-      "id": "q031",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “port” mean?",
-      "answer": "carry",
-      "explanation": "Port means carry."
+      "Question type": "ROOT",
+      "What should the student answer?": "What does the Latin root “port” mean?",
+      "Correct answer": "carry",
+      "Explanation shown after answering": "Port means carry."
     },
     {
-      "id": "q032",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “tract” mean?",
-      "answer": "to pull or draw",
-      "explanation": "Tract means to pull or draw."
+      "Question type": "ROOT",
+      "What should the student answer?": "What does the Latin root “tract” mean?",
+      "Correct answer": "to pull or draw",
+      "Explanation shown after answering": "Tract means to pull or draw."
     },
     {
-      "id": "q033",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “pel/puls” mean?",
-      "answer": "to push or drive",
-      "explanation": "Pel and puls mean to push or drive."
+      "Question type": "ROOT",
+      "What should the student answer?": "What does the Latin root “pel/puls” mean?",
+      "Correct answer": "to push or drive",
+      "Explanation shown after answering": "Pel and puls mean to push or drive."
     },
     {
-      "id": "q034",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “pos/pon” mean?",
-      "answer": "to put or place",
-      "explanation": "Pos and pon mean to put or place."
+      "Question type": "ROOT",
+      "What should the student answer?": "What does the Latin root “pos/pon” mean?",
+      "Correct answer": "to put or place",
+      "Explanation shown after answering": "Pos and pon mean to put or place."
     }
   ]
 }
