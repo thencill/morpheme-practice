@@ -39,14 +39,7 @@ fetch("questions.json")
     return response.json();
   })
   .then((data) => {
-    // Convert the easy-to-edit question names into the format used by the quiz.
-    questions = (data["Questions"] || []).map((item, index) => ({
-      id: "question-" + (index + 1),
-      category: item["Question type"] || "PRACTICE",
-      prompt: item["What should the student answer?"] || "",
-      answer: item["Correct answer"] || "",
-      explanation: item["Explanation shown after answering"] || ""
-    }));
+    questions = data.questions || [];
     $("total").textContent = questions.length + " questions in the deck";
     if (!questions.length) throw new Error("The question deck is empty.");
     $("start-practice").disabled = false;
