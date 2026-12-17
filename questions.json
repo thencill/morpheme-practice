@@ -1,243 +1,432 @@
 {
-  "instructions": "These are the 34 review questions transcribed from the uploaded class review video. Wrong answer choices are automatically pulled from the answer fields of other questions in this file.",
-  "questions": [
+  "identify": [
     {
-      "id": "q001",
-      "category": "PREFIX",
-      "prompt": "(back, again)",
-      "answer": "re-",
-      "explanation": "Re- means back or again."
+      "word": "unhappy",
+      "target": "prefix",
+      "options": [
+        "un-",
+        "-y",
+        "happy",
+        "-hap"
+      ],
+      "answer": "un-",
+      "why": "un- is a prefix. It goes at the beginning and means “not.”"
     },
     {
-      "id": "q002",
-      "category": "PREFIX",
-      "prompt": "(before)",
+      "word": "careless",
+      "target": "suffix",
+      "options": [
+        "care",
+        "-less",
+        "car-",
+        "-er"
+      ],
+      "answer": "-less",
+      "why": "-less is a suffix. It goes at the end and means “without.”"
+    },
+    {
+      "word": "preview",
+      "target": "prefix",
+      "options": [
+        "pre-",
+        "view",
+        "-ew",
+        "-er"
+      ],
       "answer": "pre-",
-      "explanation": "Pre- means before."
+      "why": "pre- means “before” and is added to the beginning."
     },
     {
-      "id": "q003",
-      "category": "PREFIX",
-      "prompt": "(after, behind, later)",
-      "answer": "post-",
-      "explanation": "Post- means after, behind, or later."
+      "word": "teacher",
+      "target": "suffix",
+      "options": [
+        "teach",
+        "-er",
+        "tea-",
+        "-ch"
+      ],
+      "answer": "-er",
+      "why": "-er is a suffix meaning “a person who does something.”"
     },
     {
-      "id": "q004",
-      "category": "PREFIX",
-      "prompt": "(before; in front; superior)",
-      "answer": "fore-",
-      "explanation": "Fore- means before, in front, or toward the front."
+      "word": "redo",
+      "target": "prefix",
+      "options": [
+        "re-",
+        "do",
+        "-do",
+        "-o"
+      ],
+      "answer": "re-",
+      "why": "re- means “again.” It is attached to the beginning of do."
     },
     {
-      "id": "q005",
-      "category": "PREFIX",
-      "prompt": "(in, at, or near the middle)",
-      "answer": "mid-",
-      "explanation": "Mid- means in, at, or near the middle."
+      "word": "hopeful",
+      "target": "suffix",
+      "options": [
+        "hope",
+        "-ful",
+        "hop-",
+        "-pe"
+      ],
+      "answer": "-ful",
+      "why": "-ful is a suffix meaning “full of.”"
     },
     {
-      "id": "q006",
-      "category": "SUFFIX",
-      "prompt": "(characterized by or having)",
-      "answer": "-y",
-      "explanation": "The suffix -y can mean characterized by or having."
+      "word": "disagree",
+      "target": "prefix",
+      "options": [
+        "dis-",
+        "agree",
+        "-ee",
+        "-s"
+      ],
+      "answer": "dis-",
+      "why": "dis- can mean “not” or “opposite of.”"
     },
     {
-      "id": "q007",
-      "category": "SUFFIX",
-      "prompt": "(possible to; can be done; able)",
-      "answer": "-able/-ible",
-      "explanation": "-Able and -ible mean possible to be or capable of being done."
-    },
-    {
-      "id": "q008",
-      "category": "SUFFIX",
-      "prompt": "(characterized by how or when something is done)",
-      "answer": "-ly",
-      "explanation": "-Ly often describes how or when something is done."
-    },
-    {
-      "id": "q009",
-      "category": "SUFFIX",
-      "prompt": "(act of, state of, result of)",
-      "answer": "-ment",
-      "explanation": "-Ment can indicate an act, state, or result."
-    },
-    {
-      "id": "q010",
-      "category": "PREFIX",
-      "prompt": "dis-",
-      "answer": "not, the opposite",
-      "explanation": "Dis- can mean not or the opposite of."
-    },
-    {
-      "id": "q011",
-      "category": "SUFFIX",
-      "prompt": "(state of)",
+      "word": "kindness",
+      "target": "suffix",
+      "options": [
+        "kind",
+        "-ness",
+        "kin-",
+        "-d"
+      ],
       "answer": "-ness",
-      "explanation": "-Ness can mean a state or condition."
+      "why": "-ness turns an adjective into a noun meaning a state or quality."
     },
     {
-      "id": "q012",
-      "category": "PREFIX",
-      "prompt": "un-",
-      "answer": "not, the opposite",
-      "explanation": "Un- means not or the opposite of."
+      "word": "transport",
+      "target": "prefix",
+      "options": [
+        "trans-",
+        "port",
+        "-ort",
+        "-t"
+      ],
+      "answer": "trans-",
+      "why": "trans- means “across” or “beyond.”"
     },
     {
-      "id": "q013",
-      "category": "PREFIX",
-      "prompt": "(not, without)",
-      "answer": "non-",
-      "explanation": "Non- means not or without."
+      "word": "quickly",
+      "target": "suffix",
+      "options": [
+        "quick",
+        "-ly",
+        "qui-",
+        "-ick"
+      ],
+      "answer": "-ly",
+      "why": "-ly is a suffix that often turns an adjective into an adverb."
     },
     {
-      "id": "q014",
-      "category": "SUFFIX",
-      "prompt": "(act of, result of)",
-      "answer": "-sion/-tion",
-      "explanation": "-Sion and -tion can indicate an act or result."
+      "word": "microscope",
+      "target": "root",
+      "options": [
+        "micro",
+        "scope",
+        "-s",
+        "mic"
+      ],
+      "answer": "scope",
+      "why": "scope is a Greek root meaning “to look” or “see.”"
     },
     {
-      "id": "q015",
-      "category": "PREFIX",
-      "prompt": "in-/im-/il-/ir-",
-      "answer": "not, no, opposite",
-      "explanation": "These prefix forms can mean not, no, or the opposite of."
+      "word": "biology",
+      "target": "root",
+      "options": [
+        "bio",
+        "logy",
+        "-y",
+        "bi"
+      ],
+      "answer": "bio",
+      "why": "bio is a Greek root meaning “life.”"
     },
     {
-      "id": "q016",
-      "category": "PREFIX",
-      "prompt": "de-",
-      "answer": "remove/reduce",
-      "explanation": "De- can mean to remove or reduce."
+      "word": "telephone",
+      "target": "root",
+      "options": [
+        "tele",
+        "phone",
+        "-e",
+        "tel"
+      ],
+      "answer": "phone",
+      "why": "phone is a Greek root meaning “sound” or “voice.”"
     },
     {
-      "id": "q017",
-      "category": "PREFIX",
-      "prompt": "co-/col-/com-/con-",
-      "answer": "with, together",
-      "explanation": "These prefix forms mean with or together."
+      "word": "submarine",
+      "target": "prefix",
+      "options": [
+        "sub-",
+        "marine",
+        "-ine",
+        "mar-"
+      ],
+      "answer": "sub-",
+      "why": "sub- means “under” or “below.”"
     },
     {
-      "id": "q018",
-      "category": "PREFIX",
-      "prompt": "e-/ex-",
-      "answer": "out or from",
-      "explanation": "E- and ex- can mean out or from."
+      "word": "movement",
+      "target": "suffix",
+      "options": [
+        "move",
+        "-ment",
+        "mov-",
+        "-ve"
+      ],
+      "answer": "-ment",
+      "why": "-ment is a suffix that can turn a verb into a noun."
+    }
+  ],
+  "meaning": [
+    {
+      "part": "anti-",
+      "options": [
+        "against",
+        "before",
+        "under",
+        "again"
+      ],
+      "answer": "against",
+      "why": "anti- means against or opposed to something."
     },
     {
-      "id": "q019",
-      "category": "PREFIX",
-      "prompt": "trans-",
-      "answer": "across, beyond",
-      "explanation": "Trans- means across or beyond."
+      "part": "mis-",
+      "options": [
+        "wrongly",
+        "together",
+        "many",
+        "between"
+      ],
+      "answer": "wrongly",
+      "why": "mis- means badly, wrongly, or incorrectly."
     },
     {
-      "id": "q020",
-      "category": "PREFIX",
-      "prompt": "dia-",
-      "answer": "between, through, across",
-      "explanation": "Dia- can mean between, through, or across."
+      "part": "-able",
+      "options": [
+        "able to be",
+        "full of",
+        "without",
+        "one who"
+      ],
+      "answer": "able to be",
+      "why": "-able means capable of or able to be."
     },
     {
-      "id": "q021",
-      "category": "PREFIX",
-      "prompt": "en-/em-/im-/in-",
-      "answer": "cause to be; put into",
-      "explanation": "These prefix forms can mean to cause to be or put into."
+      "part": "inter-",
+      "options": [
+        "between",
+        "inside",
+        "after",
+        "not"
+      ],
+      "answer": "between",
+      "why": "inter- means between or among."
     },
     {
-      "id": "q022",
-      "category": "SUFFIX",
-      "prompt": "-er/-or",
-      "answer": "someone who; something that",
-      "explanation": "-Er and -or can refer to someone who does something or something that performs a function."
+      "part": "-phobia",
+      "options": [
+        "fear",
+        "study of",
+        "love of",
+        "writing"
+      ],
+      "answer": "fear",
+      "why": "-phobia means fear or strong dislike."
     },
     {
-      "id": "q023",
-      "category": "SUFFIX",
-      "prompt": "(someone who)",
-      "answer": "-cian",
-      "explanation": "-Cian can refer to a person who practices or is skilled in something."
+      "part": "auto-",
+      "options": [
+        "self",
+        "water",
+        "earth",
+        "sound"
+      ],
+      "answer": "self",
+      "why": "auto- means self."
     },
     {
-      "id": "q024",
-      "category": "SUFFIX",
-      "prompt": "(someone who does or believes)",
-      "answer": "-ist",
-      "explanation": "-Ist refers to someone who does, practices, or believes something."
+      "part": "-ology",
+      "options": [
+        "study of",
+        "small",
+        "shape",
+        "life"
+      ],
+      "answer": "study of",
+      "why": "-ology means the study of a subject."
     },
     {
-      "id": "q025",
-      "category": "SUFFIX",
-      "prompt": "(someone or something's origin)",
-      "answer": "-ian",
-      "explanation": "-Ian can describe a person or thing associated with a place, group, or origin."
+      "part": "trans-",
+      "options": [
+        "across",
+        "under",
+        "not",
+        "one"
+      ],
+      "answer": "across",
+      "why": "trans- means across or through."
     },
     {
-      "id": "q026",
-      "category": "SUFFIX",
-      "prompt": "-ous/-eous/-ious",
-      "answer": "full of, having",
-      "explanation": "These suffixes can mean full of or having."
+      "part": "-ist",
+      "options": [
+        "a person who",
+        "full of",
+        "again",
+        "without"
+      ],
+      "answer": "a person who",
+      "why": "-ist often means a person who practices or believes in something."
     },
     {
-      "id": "q027",
-      "category": "SUFFIX",
-      "prompt": "Which suffix means “tending to”?",
-      "answer": "-ive",
-      "explanation": "-Ive can mean tending to or having the nature of."
+      "part": "geo",
+      "options": [
+        "earth",
+        "water",
+        "light",
+        "time"
+      ],
+      "answer": "earth",
+      "why": "geo is a root meaning earth."
     },
     {
-      "id": "q028",
-      "category": "SUFFIX",
-      "prompt": "Which suffix means “relating to”?",
-      "answer": "-al/-ial",
-      "explanation": "-Al and -ial mean relating to or pertaining to."
+      "part": "-scope",
+      "options": [
+        "instrument for viewing",
+        "fear of",
+        "writing",
+        "sound"
+      ],
+      "answer": "instrument for viewing",
+      "why": "-scope refers to an instrument used to look at something."
     },
     {
-      "id": "q029",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “fer” mean?",
-      "answer": "carry or bring",
-      "explanation": "Fer means to carry or bring."
+      "part": "pre-",
+      "options": [
+        "before",
+        "after",
+        "against",
+        "many"
+      ],
+      "answer": "before",
+      "why": "pre- means before."
+    }
+  ],
+  "build": [
+    {
+      "parts": [
+        "re-",
+        "play"
+      ],
+      "options": [
+        "replay",
+        "player",
+        "playing",
+        "display"
+      ],
+      "answer": "replay",
+      "why": "re- + play = replay, meaning to play again."
     },
     {
-      "id": "q030",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “mit/mis” mean?",
-      "answer": "send",
-      "explanation": "Mit and mis mean send."
+      "parts": [
+        "un-",
+        "kind"
+      ],
+      "options": [
+        "unkind",
+        "kindness",
+        "kindly",
+        "unkindly"
+      ],
+      "answer": "unkind",
+      "why": "un- + kind = unkind, meaning not kind."
     },
     {
-      "id": "q031",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “port” mean?",
-      "answer": "carry",
-      "explanation": "Port means carry."
+      "parts": [
+        "hope",
+        "-ful"
+      ],
+      "options": [
+        "hopeful",
+        "hopeless",
+        "hopefully",
+        "hoping"
+      ],
+      "answer": "hopeful",
+      "why": "hope + -ful = hopeful, meaning full of hope."
     },
     {
-      "id": "q032",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “tract” mean?",
-      "answer": "to pull or draw",
-      "explanation": "Tract means to pull or draw."
+      "parts": [
+        "care",
+        "-less"
+      ],
+      "options": [
+        "careless",
+        "careful",
+        "caring",
+        "cared"
+      ],
+      "answer": "careless",
+      "why": "care + -less = careless, meaning without care."
     },
     {
-      "id": "q033",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “pel/puls” mean?",
-      "answer": "to push or drive",
-      "explanation": "Pel and puls mean to push or drive."
+      "parts": [
+        "teach",
+        "-er"
+      ],
+      "options": [
+        "teacher",
+        "teaching",
+        "reteach",
+        "teachless"
+      ],
+      "answer": "teacher",
+      "why": "teach + -er = teacher, a person who teaches."
     },
     {
-      "id": "q034",
-      "category": "ROOT",
-      "prompt": "What does the Latin root “pos/pon” mean?",
-      "answer": "to put or place",
-      "explanation": "Pos and pon mean to put or place."
+      "parts": [
+        "dis-",
+        "agree"
+      ],
+      "options": [
+        "disagree",
+        "agreement",
+        "agreeable",
+        "agreed"
+      ],
+      "answer": "disagree",
+      "why": "dis- + agree = disagree, meaning to not agree."
+    },
+    {
+      "parts": [
+        "kind",
+        "-ness"
+      ],
+      "options": [
+        "kindness",
+        "unkind",
+        "kindly",
+        "kinder"
+      ],
+      "answer": "kindness",
+      "why": "kind + -ness = kindness, the quality of being kind."
+    },
+    {
+      "parts": [
+        "pre-",
+        "view"
+      ],
+      "options": [
+        "preview",
+        "review",
+        "viewer",
+        "viewing"
+      ],
+      "answer": "preview",
+      "why": "pre- + view = preview, to view before."
     }
   ]
 }
